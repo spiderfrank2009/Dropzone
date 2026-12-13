@@ -1,0 +1,115 @@
+
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-background-color: #f0f0f0;
+}
+
+.window-title {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222222;
+}
+
+.window-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666666;
+}
+
+.section-title {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.field-label {
+    -fx-text-fill: #555555;
+}
+
+.address {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1769aa;
+    -fx-background-color: white;
+    -fx-border-color: #c9c9c9;
+    -fx-border-width: 1px;
+    -fx-padding: 9px;
+}
+
+.muted {
+    -fx-text-fill: #777777;
+    -fx-font-size: 11px;
+}
+
+.group-panel {
+    -fx-background-color: #f8f8f8;
+    -fx-border-color: #c9c9c9;
+    -fx-border-width: 1px;
+}
+
+.qr-background {
+    -fx-background-color: white;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 1px;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #e5e5e5);
+    -fx-border-color: #999999;
+    -fx-border-radius: 2px;
+    -fx-background-radius: 2px;
+    -fx-text-fill: #222222;
+    -fx-padding: 6px 13px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #dcecff);
+    -fx-border-color: #6b9acb;
+}
+
+.button:pressed {
+    -fx-background-color: #d6e5f5;
+}
+
+.button:disabled {
+    -fx-opacity: 0.55;
+}
+
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: #c9c9c9;
+    -fx-border-width: 1px;
+    -fx-padding: 2px;
+}
+
+.list-cell {
+    -fx-background-color: white;
+    -fx-text-fill: #333333;
+    -fx-padding: 8px;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #dcecff;
+    -fx-text-fill: #222222;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #edf5ff;
+}
+
+.status-bar {
+    -fx-background-color: #e7e7e7;
+    -fx-border-color: #c9c9c9 transparent transparent transparent;
+    -fx-border-width: 1px;
+}
+
+.status-bar .label {
+    -fx-text-fill: #555555;
+    -fx-font-size: 11px;
+}
+
+.separator .line {
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px 0 0 0;
+}
