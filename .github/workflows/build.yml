@@ -1,0 +1,34 @@
+
+name: Build Dropzone
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get source code
+        uses: actions/checkout@v6
+
+      - name: Set up Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Build Dropzone
+        run: mvn --batch-mode clean package
+
+      - name: Upload build
+        uses: actions/upload-artifact@v4
+        with:
+          name: Dropzone-Build
+          path: target/*.jar
+          if-no-files-found: error
